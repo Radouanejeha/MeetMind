@@ -1,0 +1,619 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1457F4967375A7C8926B277D /* AssistantViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC44973ADB1330BA50D9CE00 /* AssistantViewModel.swift */; };
+		1EDD6B341EF66E6B79934028 /* AssistantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85CF1D30D34758AF9DE9BBD /* AssistantView.swift */; };
+		26EA7B45E4075E72F4DB5E3F /* LiveAgentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4C87DB12FBF12B9497B9E3F /* LiveAgentView.swift */; };
+		3016BC33B015406670D59087 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E7E030F2026AD4F93E10DA /* DashboardView.swift */; };
+		33E3FBF2D1FC948BA350034F /* IntelligencePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F93E9F26C6717BA2DF7C599A /* IntelligencePanel.swift */; };
+		3441FB3BC7A00019AE1BDDEF /* MeetMindCore in Frameworks */ = {isa = PBXBuildFile; productRef = F3486C3842260C444FFCC98E /* MeetMindCore */; };
+		35BABF86535EE46148FA9A8F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7088860B98A0DBA9F42F9C9 /* SettingsView.swift */; };
+		3D4C6CF67A2E2C66092B92EE /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DBA4DB7BBD27C945995E717 /* RootView.swift */; };
+		3F81B3D041B019571F6186BC /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E84961502B7A655C682B0E6B /* OnboardingView.swift */; };
+		3FF1836285D3622FC9C8BFDF /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = F629186566385BFB96C1EE69 /* AppEnvironment.swift */; };
+		561076E6A580A339A030D75E /* MeetingMinutes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07FABD845E7F1EDF8F9FA1BC /* MeetingMinutes.swift */; };
+		5BA6E1D609A99685B2479173 /* meetmind_worker.py in Resources */ = {isa = PBXBuildFile; fileRef = 4E8129E00119168962C059AF /* meetmind_worker.py */; };
+		65DC1AEA643007949EA633E9 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1573BE74C1A284F4E7D9495 /* Components.swift */; };
+		6F7FCD6721C6916D7D9075C2 /* MeetingHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C8F96AA12A1497978F8AA7 /* MeetingHistoryView.swift */; };
+		7C31BFC2C2CB74A2BA89A9B5 /* MeetMindApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B49342A88890B33D31389B3 /* MeetMindApp.swift */; };
+		80FDD1DD84DF86750D533B9F /* UISnapshotter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4EDE1FFE201471F504D52F3 /* UISnapshotter.swift */; };
+		89CAF476C501273F62235D6C /* WebsitesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32773218D0E9D75E7B0C6327 /* WebsitesView.swift */; };
+		9CD311C82380463AA05790EB /* PlannedFeatureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5481E140FFEBB327D3DB75 /* PlannedFeatureView.swift */; };
+		9FCBD5DB47F81D0271448015 /* ModelsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041D206A89F8FBFD19A93DF2 /* ModelsView.swift */; };
+		A09A898C48FF05FE8FA585E8 /* DataSourcesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01FEEDBAD349FDF6F14BEA41 /* DataSourcesView.swift */; };
+		A9804DE7CBAEDBD0C5677EC4 /* MicDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B8BED8C13D58DEEEA4782E5 /* MicDiagnostics.swift */; };
+		B06F882C2DC934ECF6C465AC /* KnowledgeBasesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1C577820A600368AA490E3D /* KnowledgeBasesView.swift */; };
+		B3FD5AD0DB4F764D09D3B27E /* TeamsScreenStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = D987906307BCB2059D6E09D8 /* TeamsScreenStream.swift */; };
+		B9079FEBC142FA9B58E2661B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C9A82B1AE8AD69905C8678AD /* Assets.xcassets */; };
+		C56C81DAB25FEBD3FB194642 /* BusinessIntelligenceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7704DF87104DF19C5E3353F /* BusinessIntelligenceView.swift */; };
+		DAB34C01ABEE4411EB79B873 /* MeetingActivator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0A0E51C86990922C7F56E9D /* MeetingActivator.swift */; };
+		FF0636D26151926A0DD55CEF /* VoiceSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5708DEBF60AAE7FFC38A85AE /* VoiceSettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01FEEDBAD349FDF6F14BEA41 /* DataSourcesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataSourcesView.swift; sourceTree = "<group>"; };
+		041D206A89F8FBFD19A93DF2 /* ModelsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelsView.swift; sourceTree = "<group>"; };
+		07FABD845E7F1EDF8F9FA1BC /* MeetingMinutes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingMinutes.swift; sourceTree = "<group>"; };
+		20E7E030F2026AD4F93E10DA /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		24ADE5FDD3A4951D0C352D09 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2B8BED8C13D58DEEEA4782E5 /* MicDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicDiagnostics.swift; sourceTree = "<group>"; };
+		32773218D0E9D75E7B0C6327 /* WebsitesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebsitesView.swift; sourceTree = "<group>"; };
+		3A5481E140FFEBB327D3DB75 /* PlannedFeatureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannedFeatureView.swift; sourceTree = "<group>"; };
+		4B49342A88890B33D31389B3 /* MeetMindApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetMindApp.swift; sourceTree = "<group>"; };
+		4E8129E00119168962C059AF /* meetmind_worker.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = meetmind_worker.py; sourceTree = "<group>"; };
+		5708DEBF60AAE7FFC38A85AE /* VoiceSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceSettingsView.swift; sourceTree = "<group>"; };
+		64B168C9CA0F564525F556E1 /* MeetMindAI.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MeetMindAI.entitlements; sourceTree = "<group>"; };
+		776F55E9C8DC2EE32851BD0D /* MeetMindAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeetMindAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9DBA4DB7BBD27C945995E717 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A7088860B98A0DBA9F42F9C9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AC44973ADB1330BA50D9CE00 /* AssistantViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantViewModel.swift; sourceTree = "<group>"; };
+		B2C8F96AA12A1497978F8AA7 /* MeetingHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingHistoryView.swift; sourceTree = "<group>"; };
+		B7704DF87104DF19C5E3353F /* BusinessIntelligenceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusinessIntelligenceView.swift; sourceTree = "<group>"; };
+		C0A0E51C86990922C7F56E9D /* MeetingActivator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingActivator.swift; sourceTree = "<group>"; };
+		C9A82B1AE8AD69905C8678AD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D1573BE74C1A284F4E7D9495 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		D1C577820A600368AA490E3D /* KnowledgeBasesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeBasesView.swift; sourceTree = "<group>"; };
+		D37A7E0F2FD2F81B9153AAA1 /* MeetMindCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = MeetMindCore; path = Packages/MeetMindCore; sourceTree = SOURCE_ROOT; };
+		D85CF1D30D34758AF9DE9BBD /* AssistantView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantView.swift; sourceTree = "<group>"; };
+		D987906307BCB2059D6E09D8 /* TeamsScreenStream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamsScreenStream.swift; sourceTree = "<group>"; };
+		E4C87DB12FBF12B9497B9E3F /* LiveAgentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveAgentView.swift; sourceTree = "<group>"; };
+		E84961502B7A655C682B0E6B /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		F47F504502C7B84C55C988E7 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		F4EDE1FFE201471F504D52F3 /* UISnapshotter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UISnapshotter.swift; sourceTree = "<group>"; };
+		F629186566385BFB96C1EE69 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		F93E9F26C6717BA2DF7C599A /* IntelligencePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntelligencePanel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0A0FA94EC7F58E3832C9A767 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3441FB3BC7A00019AE1BDDEF /* MeetMindCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03C594C6BA23C663C4B54E8E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				041D206A89F8FBFD19A93DF2 /* ModelsView.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		0F0A3C1D87F2D9106AAFBF1C /* Assistant */ = {
+			isa = PBXGroup;
+			children = (
+				D85CF1D30D34758AF9DE9BBD /* AssistantView.swift */,
+				AC44973ADB1330BA50D9CE00 /* AssistantViewModel.swift */,
+			);
+			path = Assistant;
+			sourceTree = "<group>";
+		};
+		28203172CF18A10EDBF77F79 /* Voice */ = {
+			isa = PBXGroup;
+			children = (
+				5708DEBF60AAE7FFC38A85AE /* VoiceSettingsView.swift */,
+			);
+			path = Voice;
+			sourceTree = "<group>";
+		};
+		2B834462D1EE4A2B9CFA7BC5 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				D37A7E0F2FD2F81B9153AAA1 /* MeetMindCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		3855B7FB9BD63145C37C243D /* Planned */ = {
+			isa = PBXGroup;
+			children = (
+				3A5481E140FFEBB327D3DB75 /* PlannedFeatureView.swift */,
+			);
+			path = Planned;
+			sourceTree = "<group>";
+		};
+		3C55E17C00471DED26B172FE /* Meeting */ = {
+			isa = PBXGroup;
+			children = (
+				E4C87DB12FBF12B9497B9E3F /* LiveAgentView.swift */,
+				07FABD845E7F1EDF8F9FA1BC /* MeetingMinutes.swift */,
+				D987906307BCB2059D6E09D8 /* TeamsScreenStream.swift */,
+			);
+			path = Meeting;
+			sourceTree = "<group>";
+		};
+		3DE7CDA170E228560690CA93 /* BI */ = {
+			isa = PBXGroup;
+			children = (
+				B7704DF87104DF19C5E3353F /* BusinessIntelligenceView.swift */,
+			);
+			path = BI;
+			sourceTree = "<group>";
+		};
+		402B24DB1F8C1CF9E12DC8A1 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				01FEEDBAD349FDF6F14BEA41 /* DataSourcesView.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		440F7407CD106C05069FA9D2 /* Knowledge */ = {
+			isa = PBXGroup;
+			children = (
+				D1C577820A600368AA490E3D /* KnowledgeBasesView.swift */,
+				32773218D0E9D75E7B0C6327 /* WebsitesView.swift */,
+			);
+			path = Knowledge;
+			sourceTree = "<group>";
+		};
+		458BA0C9AF6799A80151B5BA /* Debug */ = {
+			isa = PBXGroup;
+			children = (
+				2B8BED8C13D58DEEEA4782E5 /* MicDiagnostics.swift */,
+				F4EDE1FFE201471F504D52F3 /* UISnapshotter.swift */,
+			);
+			path = Debug;
+			sourceTree = "<group>";
+		};
+		4E6A2ADD4649008BF6C80763 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				EC4C418CCB70E761A15DF17D /* Activation */,
+				0F0A3C1D87F2D9106AAFBF1C /* Assistant */,
+				3DE7CDA170E228560690CA93 /* BI */,
+				F51B01CC05752F0937CC06A2 /* Dashboard */,
+				402B24DB1F8C1CF9E12DC8A1 /* Data */,
+				E5BDCB3EDEAAEC890DE72985 /* History */,
+				440F7407CD106C05069FA9D2 /* Knowledge */,
+				3C55E17C00471DED26B172FE /* Meeting */,
+				03C594C6BA23C663C4B54E8E /* Models */,
+				752BA5836D0CAB9F8F2F3642 /* Onboarding */,
+				3855B7FB9BD63145C37C243D /* Planned */,
+				702288D9628655E08078DFE5 /* Settings */,
+				28203172CF18A10EDBF77F79 /* Voice */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		5F557A96AC5C7FBA1277D8D5 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				F47F504502C7B84C55C988E7 /* Base.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		702288D9628655E08078DFE5 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A7088860B98A0DBA9F42F9C9 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		752BA5836D0CAB9F8F2F3642 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				E84961502B7A655C682B0E6B /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		81EEF056DE360D0F1083D080 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				D1573BE74C1A284F4E7D9495 /* Components.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		92D3003089C5C788FB0ACED5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				776F55E9C8DC2EE32851BD0D /* MeetMindAI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A544DE35319AD6B9FF59CBAA /* python */ = {
+			isa = PBXGroup;
+			children = (
+				4E8129E00119168962C059AF /* meetmind_worker.py */,
+			);
+			path = python;
+			sourceTree = "<group>";
+		};
+		AA0CA53273C68496BA87DF0B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C9A82B1AE8AD69905C8678AD /* Assets.xcassets */,
+				24ADE5FDD3A4951D0C352D09 /* Info.plist */,
+				64B168C9CA0F564525F556E1 /* MeetMindAI.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AF58319EA412031F05BB4515 = {
+			isa = PBXGroup;
+			children = (
+				CDB67BAFBCF26EC944FF3B4D /* App */,
+				5F557A96AC5C7FBA1277D8D5 /* Config */,
+				2B834462D1EE4A2B9CFA7BC5 /* Packages */,
+				A544DE35319AD6B9FF59CBAA /* python */,
+				92D3003089C5C788FB0ACED5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CDB67BAFBCF26EC944FF3B4D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F629186566385BFB96C1EE69 /* AppEnvironment.swift */,
+				4B49342A88890B33D31389B3 /* MeetMindApp.swift */,
+				81EEF056DE360D0F1083D080 /* Components */,
+				458BA0C9AF6799A80151B5BA /* Debug */,
+				4E6A2ADD4649008BF6C80763 /* Features */,
+				E97D0D053FA0CEACEC24375D /* Navigation */,
+				AA0CA53273C68496BA87DF0B /* Resources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E5BDCB3EDEAAEC890DE72985 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				B2C8F96AA12A1497978F8AA7 /* MeetingHistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		E97D0D053FA0CEACEC24375D /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				9DBA4DB7BBD27C945995E717 /* RootView.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		EC4C418CCB70E761A15DF17D /* Activation */ = {
+			isa = PBXGroup;
+			children = (
+				F93E9F26C6717BA2DF7C599A /* IntelligencePanel.swift */,
+				C0A0E51C86990922C7F56E9D /* MeetingActivator.swift */,
+			);
+			path = Activation;
+			sourceTree = "<group>";
+		};
+		F51B01CC05752F0937CC06A2 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				20E7E030F2026AD4F93E10DA /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5C91391F55CBABF5BBD5F357 /* MeetMindAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CAC66E11C057A2CFAD8134F7 /* Build configuration list for PBXNativeTarget "MeetMindAI" */;
+			buildPhases = (
+				0BDB2E1234D0E94858261FCE /* Sources */,
+				80579A25E0C26F3F9D97053B /* Resources */,
+				0A0FA94EC7F58E3832C9A767 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MeetMindAI;
+			packageProductDependencies = (
+				F3486C3842260C444FFCC98E /* MeetMindCore */,
+			);
+			productName = MeetMindAI;
+			productReference = 776F55E9C8DC2EE32851BD0D /* MeetMindAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		514D1DE5CF56BBF1942A9AFA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					5C91391F55CBABF5BBD5F357 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 0791D90A4B3FB8FCB7BDFD70 /* Build configuration list for PBXProject "MeetMindAI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AF58319EA412031F05BB4515;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8CE5A9040AFD162EC94E5880 /* XCLocalSwiftPackageReference "Packages/MeetMindCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 92D3003089C5C788FB0ACED5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5C91391F55CBABF5BBD5F357 /* MeetMindAI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		80579A25E0C26F3F9D97053B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9079FEBC142FA9B58E2661B /* Assets.xcassets in Resources */,
+				5BA6E1D609A99685B2479173 /* meetmind_worker.py in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0BDB2E1234D0E94858261FCE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FF1836285D3622FC9C8BFDF /* AppEnvironment.swift in Sources */,
+				1EDD6B341EF66E6B79934028 /* AssistantView.swift in Sources */,
+				1457F4967375A7C8926B277D /* AssistantViewModel.swift in Sources */,
+				C56C81DAB25FEBD3FB194642 /* BusinessIntelligenceView.swift in Sources */,
+				65DC1AEA643007949EA633E9 /* Components.swift in Sources */,
+				3016BC33B015406670D59087 /* DashboardView.swift in Sources */,
+				A09A898C48FF05FE8FA585E8 /* DataSourcesView.swift in Sources */,
+				33E3FBF2D1FC948BA350034F /* IntelligencePanel.swift in Sources */,
+				B06F882C2DC934ECF6C465AC /* KnowledgeBasesView.swift in Sources */,
+				26EA7B45E4075E72F4DB5E3F /* LiveAgentView.swift in Sources */,
+				7C31BFC2C2CB74A2BA89A9B5 /* MeetMindApp.swift in Sources */,
+				DAB34C01ABEE4411EB79B873 /* MeetingActivator.swift in Sources */,
+				6F7FCD6721C6916D7D9075C2 /* MeetingHistoryView.swift in Sources */,
+				561076E6A580A339A030D75E /* MeetingMinutes.swift in Sources */,
+				A9804DE7CBAEDBD0C5677EC4 /* MicDiagnostics.swift in Sources */,
+				9FCBD5DB47F81D0271448015 /* ModelsView.swift in Sources */,
+				3F81B3D041B019571F6186BC /* OnboardingView.swift in Sources */,
+				9CD311C82380463AA05790EB /* PlannedFeatureView.swift in Sources */,
+				3D4C6CF67A2E2C66092B92EE /* RootView.swift in Sources */,
+				35BABF86535EE46148FA9A8F /* SettingsView.swift in Sources */,
+				B3FD5AD0DB4F764D09D3B27E /* TeamsScreenStream.swift in Sources */,
+				80FDD1DD84DF86750D533B9F /* UISnapshotter.swift in Sources */,
+				FF0636D26151926A0DD55CEF /* VoiceSettingsView.swift in Sources */,
+				89CAF476C501273F62235D6C /* WebsitesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		019E62116D3124EF4F291801 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		75CB3B424AF2075B16C18559 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F2941C26341A7CAF6E3D38BA /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F47F504502C7B84C55C988E7 /* Base.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = App/Resources/MeetMindAI.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.meetmind.MeetMindAI;
+				PRODUCT_MODULE_NAME = MeetMindAI;
+				PRODUCT_NAME = "MeetMind AI";
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+			name = Release;
+		};
+		F618AB647CB1944617D1FA57 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F47F504502C7B84C55C988E7 /* Base.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = App/Resources/MeetMindAI.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.meetmind.MeetMindAI;
+				PRODUCT_MODULE_NAME = MeetMindAI;
+				PRODUCT_NAME = "MeetMind AI";
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0791D90A4B3FB8FCB7BDFD70 /* Build configuration list for PBXProject "MeetMindAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				019E62116D3124EF4F291801 /* Debug */,
+				75CB3B424AF2075B16C18559 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CAC66E11C057A2CFAD8134F7 /* Build configuration list for PBXNativeTarget "MeetMindAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F618AB647CB1944617D1FA57 /* Debug */,
+				F2941C26341A7CAF6E3D38BA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		8CE5A9040AFD162EC94E5880 /* XCLocalSwiftPackageReference "Packages/MeetMindCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/MeetMindCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F3486C3842260C444FFCC98E /* MeetMindCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MeetMindCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 514D1DE5CF56BBF1942A9AFA /* Project object */;
+}

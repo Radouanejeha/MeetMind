@@ -1,0 +1,16 @@
+build/
+DerivedData/
+.build/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+.DS_Store
+# Never commit credentials
+.env
+*.env
+*credentials*.json
+*.p12
+*.pem
+GoogleService-*.json
+Config/Signing.local.xcconfig
+dist/

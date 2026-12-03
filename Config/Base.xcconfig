@@ -1,0 +1,5 @@
+// Shared build settings. Ad-hoc signing by default; a developer can provide a stable
+// identity in Signing.local.xcconfig (git-ignored) so Keychain access survives rebuilds.
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+#include? "Signing.local.xcconfig"
